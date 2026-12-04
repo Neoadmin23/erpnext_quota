@@ -1,0 +1,33 @@
+[project]
+name = "erpnext_quota"
+version = "0.1.0"
+description = "App to manage ERPNext User and Space limitations"
+authors = [
+    { name = "Havenir Solutions Private Limited", email = "info@havenir.com" }
+]
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = [
+    # "frappe~=15.0.0" # Installed and managed by bench.
+]
+
+
+[tool.bench.frappe-dependencies]
+# The Frappe version this app is compatible with (managed by bench).
+frappe = ">=15.0.0,<16.0.0"
+
+[tool.bench.dev-dependencies]
+# These dependencies are only installed when developer mode is enabled
+# package_name = "~=1.1.0"
+
+# These apt dependencies will be installed from Ubuntu repositories when you host your app on Frappe Cloud
+[deploy.dependencies.apt]
+packages = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
