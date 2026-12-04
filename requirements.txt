@@ -1,1 +1,2 @@
-frappe
+# Frappe is installed and managed by bench via [tool.bench.frappe-dependencies] in pyproject.toml.
+# Do not add frappe here.
